@@ -74,6 +74,24 @@ ESP32 기반 엘리베이터 대기시간 예측 및 최적 이동 경로 추천
 - ESP32 펌웨어 빌드 및 브라우저 동작 검증
 - 2026년 전자전시회 작품 완성 및 전시
 
+## Project Demo
+
+### Exhibition
+
+2026년 동국대학교 전자전기공학부 전자전시회에서
+D-map 시스템의 완성된 모형과 동작을 시연하였습니다.
+
+<img src="이미지/Exhibition.jpg" width="750">
+
+### Mobile Web Interface
+
+ESP32의 자체 Wi-Fi AP에 연결하여 스마트폰 브라우저에서
+예상 대기시간, 추정 대기 인원, 9층 도착시간 및
+추천 이동 경로를 확인할 수 있습니다.
+
+<img src="이미지/Web_interface.png" width="350">
+
+
 ## Limitations
 
 - 실제 건물이 아닌 축척 모형을 기반으로 구현
